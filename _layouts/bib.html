@@ -133,6 +133,9 @@
         <div class="periodical">
           {{ entry.note | strip }}
         </div>
+        {% if entry.award != blank %}
+          <div class="periodical"><strong>{{ entry.award | strip | escape }}</strong></div>
+        {% endif %}
 
           <!-- Links/Buttons -->
           <div class="links">
